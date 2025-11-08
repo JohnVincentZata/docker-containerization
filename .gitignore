@@ -1,0 +1,23 @@
+# Ignore Visual Studio files
+.vs/
+bin/
+obj/
+
+# Ignore user-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ignore build and publish folders
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Ignore Docker build outputs
+*.pid
+*.log
+*.tar

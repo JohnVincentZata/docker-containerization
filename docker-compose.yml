@@ -1,0 +1,10 @@
+services:
+  dockercontainerization:
+    image: ${DOCKER_REGISTRY-}dockercontainerization
+    build:
+      context: .
+      dockerfile: DockerContainerization/Dockerfile
+  catalogdb:
+    image: postgres
+volumes:
+  postgres_catalog:
